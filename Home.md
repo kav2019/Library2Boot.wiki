@@ -1,9 +1,8 @@
-![](C:\Users\Александр\Downloads\2023-04-09_19-19-35.png)***
 Library Learning Project
 
 ***
 
-An application for tracking visitors and the books they use
+An application for tracking visitors and the books they use.
 
 ***
 Technologies / tools used:
@@ -20,4 +19,8 @@ Start app:
 2. In the browser, when a request is made to the address "http://localhost:8080/", it will be automatically redirected to an authentication page with the possibility of registration
 
 ***
-
+The possibility of registration and authentication is implemented
+***
+Implemented pagination and data output for a given number of pages
+***
+Validation of the entered data and filled in fields is implemented
